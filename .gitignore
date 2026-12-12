@@ -1,0 +1,38 @@
+# === 1. 模型权重与训练中间产物 ===
+BERT4NID-main/checkpoints/
+BERT4NID-main/vocab/pretrain_runs/
+*.pt
+*.pth
+*.bin
+*.bin-*
+*.ckpt
+*.safetensors
+
+# === 2. 数据集与大语料 ===
+BERT4NID-main/datasets/
+BERT4NID-main/datasets_libo/
+BERT4NID-main/vocab/corpora*.txt
+
+# === 3. 嵌套第三方仓库 ===
+BERT4NID-main/apex/
+
+# === 4. Python 缓存与构建产物 ===
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+
+# === 5. 日志文件与日志目录 ===
+*.log
+**/logs/
+
+# === 6. 系统、编辑器与占位目录 ===
+.DS_Store
+~$*
+.vscode/
+中期报告/
+
+# === 7. 中期报告与参考资料 ===
+midterm_report/
